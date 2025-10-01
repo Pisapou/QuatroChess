@@ -3,6 +3,8 @@ import pygame
 def co_valides(i,j) :
     return i >= 0 and j >= 0 and i < N and j < N
 
+# coucou
+
 class Piece :
 
     # Chaque pièce soit avoir les fonctions : signature, coups_jouables, valeur
